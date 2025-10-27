@@ -9,7 +9,7 @@ const config = {
   port: 5432,
   user: 'postgres',
   password: 'Karthikeyan',
-  database: 'hospital_db'
+  database: 'hospital_hp'
 };
 
 // Observe application's life cycle to disconnect the datasource when
